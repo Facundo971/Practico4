@@ -45,7 +45,7 @@
     End Sub
 
     Private Sub LBResultado_SelectedIndexChanged(sender As Object, e As EventArgs) Handles LBResultado.SelectedIndexChanged
-        'LBResultado.Text = ""
+
     End Sub
 
     Private Sub BPares_Click(sender As Object, e As EventArgs) Handles BPares.Click
